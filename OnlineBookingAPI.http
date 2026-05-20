@@ -1,0 +1,6 @@
+@OnlineBookingAPI_HostAddress = http://localhost:5156
+
+GET {{OnlineBookingAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

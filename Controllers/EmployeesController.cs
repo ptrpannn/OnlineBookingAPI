@@ -15,12 +15,14 @@ namespace OnlineBookingAPI.Controllers
         public EmployeesController(ApplicationDbContextParak dbContext)
         {
             this.dbContext = dbContext;
+            
         }
 
         [HttpGet]
         public IActionResult GetAllEmployee()
         {
             var allEmployee = dbContext.employees.ToList();
+            string parak = "parak";
             return Ok(allEmployee);
         }
 
@@ -75,7 +77,7 @@ namespace OnlineBookingAPI.Controllers
             dbContext.SaveChanges();
             return Ok(employee);    
 
-
+            //this is coming from feat dev test
         }
         [HttpDelete]
         [Route("{id:guid}")]

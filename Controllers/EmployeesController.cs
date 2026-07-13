@@ -15,12 +15,14 @@ namespace OnlineBookingAPI.Controllers
         public EmployeesController(ApplicationDbContextParak dbContext)
         {
             this.dbContext = dbContext;
+            
         }
 
         [HttpGet]
         public IActionResult GetAllEmployee()
         {
             var allEmployee = dbContext.employees.ToList();
+            string parak = "parak";
             return Ok(allEmployee);
         }
 
